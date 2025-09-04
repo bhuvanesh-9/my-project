@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bhuvanesh Reddy - Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.6;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    nav {
+      background-color: #222;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav h1 {
+      font-size: 1.5rem;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      
+    }
+
+    nav ul li a:hover {
+      color: #00bcd4;
+    }
+
+    #home {
+      background-color: #00bcd4;
+      color: white;
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+
+    #home h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .container {
+      padding: 2rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    section {
+      margin-bottom: 3rem;
+      opacity: 0;
+      
+    }
+
+    section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: #00bcd4;
+    }
+
+    ul {
+      list-style: disc inside;
+    }
+
+    .project-card {
+      background: white;
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      margin-bottom: 1rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #222;
+      color: white;
+    }
+
+    /* Responsive design */
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+        background: #333;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        display: none;
+      }
+
+      nav.active ul {
+        display: flex;
+      }
+
+      nav .menu-toggle {
+        display: block;
+        cursor: pointer;
+      }
+
+      nav h1 {
+        font-size: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <h1>Bhuvanesh Reddy</h1>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home">
+    <h1>Hi, I'm Bhuvanesh Reddy</h1>
+    <p>Web Developer | Frontend Specialist | Python Enthusiast</p>
+  </section>
+
+  <!-- Content Container -->
+  <div class="container">
+
+    <!-- About -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Hello! I'm a passionate web developer from Hyderabad with over 3 years of experience building modern, responsive websites and web applications. I love writing clean, efficient code and turning ideas into reality through design and technology. I specialize in frontend development but also enjoy working with Python and Java. When I'm not coding, you can find me learning new tools, contributing to open-source, or exploring new tech trends.</p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML, CSS, JavaScript</li>
+        <li>Responsive Web Design</li>
+        <li>Python</li>
+        <li>Java</li>
+      </ul>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <h3>Frontend Developer - XYZ Company</h3>
+      <p><strong>Jan 2022 – Present</strong></p>
+      <ul>
+        <li>Built and maintained company website</li>
+        <li>Collaborated with designers to improve UI/UX</li>
+      </ul>
+
+      <h3>Junior Web Developer - ABC Solutions</h3>
+      <p><strong>Jun 2020 – Dec 2021</strong></p>
+      <ul>
+        <li>Assisted in developing client websites</li>
+        <li>Performed testing and debugging</li>
+      </ul>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>A responsive personal portfolio to showcase my skills and projects.</p>
+      </div>
+
+      <div class="project-card">
+        <h3>Task Manager App</h3>
+        <p>A simple to-do list app built using vanilla JavaScript.</p>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+      <h2>Education</h2>
+      <p><strong>B.Sc. in Computer Science</strong><br>
+        XYZ University, 2016 – 2020</p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:bhuvanesh.reddy@example.com">bhuvanesh.reddy@example.com</a></p>
+      <p>Phone: <a href="tel:9999999999">9999999999</a></p>
+      <p>Location: Hyderabad, India</p>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Bhuvanesh Reddy. All rights reserved.</p>
+  </footer>
+
+  <!-- Scroll-in Animation Script -->
+  <script>
+    const sections = document.querySelectorAll("section");
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+        }
+      });
+    }, {
+      threshold: 0.1
+    });
+
+    sections.forEach(section => {
+      observer.observe(section);
+    });
+  </script>
+</body>
+</html>
